@@ -1,84 +1,70 @@
 # ⚡ ASHWIN K
 
-### `AI & MACHINE LEARNING DEVELOPER | PYTHON ENTHUSIAST`
+### AI & MACHINE LEARNING DEVELOPER | PYTHON ENTHUSIAST
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+Digital+Space+%F0%9F%91%8B;Building+Intelligent+Solutions+%F0%9F%A4%96;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Innovation;Think+%E2%80%A2+Build+%E2%80%A2+Innovate](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=700\&lines=Welcome+to+my+Digital+Space+%F0%9F%91%8B;Building+Intelligent+Solutions+%F0%9F%A4%96;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Innovation;Think+%E2%80%A2+Build+%E2%80%A2+Innovate)" alt="Typing SVG"/> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+Digital+Space;Building+Intelligent+Solutions;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Innovation;Think+%E2%80%A2+Build+%E2%80%A2+Innovate)
 
-\<p align="center">   \<a href="[https://github.com/Ashwin0223](https://github.com/Ashwin0223)">     \<img src="[https://img.shields.io/badge/GitHub-Ashwin0223-00F7FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080B16](https://img.shields.io/badge/GitHub-Ashwin0223-00F7FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=080B16)"/>   \</a>   \<a href="[https://www.linkedin.com/in/ashwin-k-196527304/](https://www.linkedin.com/in/ashwin-k-196527304/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-00F7FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080B16](https://img.shields.io/badge/LinkedIn-Connect-00F7FF?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=080B16)"/>   \</a>   \<a href="mailto\:ashwinkathir2006\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-00F7FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080B16](https://img.shields.io/badge/Email-Contact-00F7FF?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=080B16)"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Ashwin0223-00F7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashwin0223)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashwin-k-196527304/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashwinkathir2006@gmail.com)
 
 ---
 
 ## 👨‍💻 ABOUT ME
 
-```python
-class Ashwin:
-    def __init__(self):
-        self.name = "Ashwin K"
-        self.username = "Ashwin0223"
-        self.role = "AI & ML Developer"
-        self.languages = ["Python", "Java", "C", "C++"]
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Deep Learning",
-            "Computer Vision",
-            "Natural Language Processing",
-            "Digital Forensics"
-        ]
-        self.mindset = "Learn | Build | Innovate"
-
-    def introduce(self):
-        return "Building intelligent solutions for real-world problems."
-
-me = Ashwin()
-print(me.introduce())
-```
+I'm an aspiring AI and Machine Learning developer passionate about building intelligent applications and solving real-world problems through technology.
 
 - 🎓 AI & Computer Science Student
-- 🤖 Passionate about Artificial Intelligence and Machine Learning
-- 🧠 Exploring intelligent systems, NLP and Computer Vision
-- 🔬 Interested in AI-powered digital forensic technologies
-- 💻 Building practical projects that solve real-world problems
-- 🌱 Always learning, experimenting and improving
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🧠 Exploring Deep Learning, NLP and Computer Vision
+- 🔍 Interested in Digital Forensics and Intelligent Systems
+- 💻 Building innovative AI-powered applications
+- 🌱 Constantly learning and exploring new technologies
+- 🎯 Aspiring AI Engineer
+
+> "Innovation begins when curiosity meets execution."
 
 ---
 
-## ⚙️ TECH STACK
+## ⚙️ TECHNICAL SKILLS
 
-### 💻 Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,mysql&theme=dark](https://skillicons.dev/icons?i=python,java,c,cpp,mysql\&theme=dark)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🧠 AI / ML & Data Science
+**AI / ML & Data Science**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-00D9FF?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-00D9FF?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-00D9FF?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-00D9FF?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Computer%20Vision-00D9FF?style=for-the-badge](https://img.shields.io/badge/Computer%20Vision-00D9FF?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NLP-00D9FF?style=for-the-badge](https://img.shields.io/badge/NLP-00D9FF?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Sentence--BERT-00D9FF?style=for-the-badge](https://img.shields.io/badge/Sentence--BERT-00D9FF?style=for-the-badge)"/>
-\</p>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-00D9FF?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-00D9FF?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-00D9FF?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-00D9FF?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-### 🛠️ Tools & Technologies
+**Tools & Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino,mongodb,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,arduino,mongodb,linux\&theme=dark)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-### 01 | SHADOW TRACE 🔍
+### 🔍 01. SHADOW TRACE
 
 **Multimodal Digital Forensic Intelligence Platform**
 
 An AI-powered forensic evidence intelligence platform designed to connect and analyze multiple evidence sources, including documents, audio, communication records, CCTV metadata and geospatial telemetry.
 
-**Core Technologies**
-
+**Key Technologies**
 - Python
 - Sentence-BERT
 - HNSW Vector Retrieval
@@ -86,14 +72,13 @@ An AI-powered forensic evidence intelligence platform designed to connect and an
 - Natural Language Processing
 - Claim-level Citation Validation
 
-### 02 | SUSPICIOUS ACTIVITY DETECTION ROVER 🤖
+### 🤖 02. SUSPICIOUS ACTIVITY DETECTION ROVER
 
 **Intelligent Surveillance & Monitoring System**
 
 A smart robotic surveillance system integrating an ESP32-CAM, Arduino, obstacle avoidance and remote monitoring capabilities.
 
-**Core Technologies**
-
+**Key Technologies**
 - Arduino UNO
 - ESP32-CAM
 - Ultrasonic Sensor
@@ -101,14 +86,13 @@ A smart robotic surveillance system integrating an ESP32-CAM, Arduino, obstacle 
 - Embedded Systems
 - IoT
 
-### 03 | COMPUTER VISION PROJECTS 👁️
+### 👁️ 03. COMPUTER VISION APPLICATIONS
 
 **Intelligent Visual Processing**
 
 Exploring computer vision applications, including motion detection, object tracking and image processing using Python.
 
-**Core Technologies**
-
+**Key Technologies**
 - Python
 - OpenCV
 - NumPy
@@ -118,36 +102,38 @@ Exploring computer vision applications, including motion detection, object track
 
 ## 📊 GITHUB ANALYTICS
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Ashwin0223&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF&icon_color=00F7FF&bg_color=080B16](https://github-readme-stats.vercel.app/api?username=Ashwin0223\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=00F7FF\&icon_color=00F7FF\&bg_color=080B16)"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ashwin0223&layout=compact&theme=tokyonight&hide_border=true&title_color=00F7FF&bg_color=080B16](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashwin0223\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=00F7FF\&bg_color=080B16)"/> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ashwin0223&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF&icon_color=00F7FF&bg_color=080B16)
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Ashwin0223&theme=tokyonight&hide_border=true&background=080B16&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF](https://streak-stats.demolab.com?user=Ashwin0223\&theme=tokyonight\&hide_border=true\&background=080B16\&ring=00F7FF\&fire=00F7FF\&currStreakLabel=00F7FF)"/> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashwin0223&layout=compact&theme=tokyonight&hide_border=true&title_color=00F7FF&bg_color=080B16)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Ashwin0223&theme=tokyonight&hide_border=true&background=080B16&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF)
 
 ---
 
 ## 🏆 GITHUB TROPHIES
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Ashwin0223&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=Ashwin0223\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)"/> \</p>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Ashwin0223&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1)
 
 ---
 
-## 🐍 CONTRIBUTION GRAPH
+## 🐍 CONTRIBUTION ACTIVITY
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/Ashwin0223/Ashwin0223/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ashwin0223/Ashwin0223/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation"/> \</p>
+![Contribution Snake](https://raw.githubusercontent.com/Ashwin0223/Ashwin0223/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
 ## 🌐 CONNECT WITH ME
 
-\<p align="center">   \<a href="[https://github.com/Ashwin0223](https://github.com/Ashwin0223)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-00F7FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080B16](https://img.shields.io/badge/GitHub-Profile-00F7FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=080B16)"/>   \</a>   \<a href="[https://www.linkedin.com/in/ashwin-k-196527304/](https://www.linkedin.com/in/ashwin-k-196527304/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-00F7FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080B16](https://img.shields.io/badge/LinkedIn-Connect-00F7FF?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=080B16)"/>   \</a>   \<a href="mailto\:ashwinkathir2006\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-00F7FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080B16](https://img.shields.io/badge/Gmail-Contact-00F7FF?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=080B16)"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Ashwin0223)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ashwin-k-196527304/)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:ashwinkathir2006@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:003B55,100:00F7FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080B16,50:003B55,100:00F7FF\&height=120\&section=footer)"/>
-\</p>
+### ⚡ THINK. BUILD. INNOVATE. REPEAT.
 
-\<h3 align="center">⚡ THINK. BUILD. INNOVATE. REPEAT.\</h3>
+*Thanks for visiting my GitHub profile! Let's build something extraordinary.*
 
-\<p align="center">
-&#x20; \<i>Thanks for visiting my profile. Let's build something extraordinary!\</i>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=Ashwin0223&color=00F7FF&style=for-the-badge&label=PROFILE+VIEWS)
